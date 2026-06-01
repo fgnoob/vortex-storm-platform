@@ -1,0 +1,104 @@
+{
+  "tokens": {
+    "colors": {
+      "accent": "#ff7a59",
+      "primary": "#16d5e6",
+      "scheme": "dark-only: deep navy (#0b0d14) bg, #ffffff text, teal (#16d5e6) primary, coral (#ff7a59) accent",
+      "secondary": "#ff7a59"
+    },
+    "typography": {
+      "fontFamily": "Roobert UI, JetBrains Mono, sans-serif/monospace stack",
+      "fontType": "Roobert UI (primary), JetBrains Mono (code/stats/links)"
+    },
+    "radii": {
+      "default": "18px card, 999px buttons, 6px inputs",
+      "full": "9999px",
+      "lg": "1rem",
+      "sm": "0.25rem"
+    },
+    "shadows": {
+      "default": "multi-layered, directionally soft black with teal/coral hints, up to 20px spread",
+      "lg": "0 8px 24px rgba(0,0,0,0.2)",
+      "md": "0 4px 12px rgba(0,0,0,0.15)",
+      "sm": "0 1px 3px rgba(0,0,0,0.1)"
+    },
+    "spacing": {
+      "2xl": "6rem",
+      "lg": "2rem",
+      "md": "1rem",
+      "sm": "0.5rem",
+      "xl": "4rem",
+      "xs": "0.25rem"
+    }
+  },
+  "shared_components": [
+    {
+      "name": "Header",
+      "path": "src/components/Header.jsx",
+      "purpose": "Provides top-level site navigation and branding.",
+      "props": [
+        "onDocsClick",
+        "onPricingClick"
+      ]
+    },
+    {
+      "name": "HeroTerminal",
+      "path": "src/components/HeroTerminal.jsx",
+      "purpose": "Visually commands attention and drives primary actions, demonstrates SDK with kinetic code animation.",
+      "props": [
+        "onGetStarted",
+        "onDocs"
+      ]
+    },
+    {
+      "name": "FeaturesGrid",
+      "path": "src/components/FeaturesGrid.jsx",
+      "purpose": "Visualizes core Hydra Auth features with strong product focus, grouped for scannability.",
+      "props": []
+    },
+    {
+      "name": "SDKSupportTabs",
+      "path": "src/components/SDKSupportTabs.jsx",
+      "purpose": "Highlights cross-platform SDK coverage and lets users interactively see relevant code samples.",
+      "props": []
+    },
+    {
+      "name": "StatsStrip",
+      "path": "src/components/StatsStrip.jsx",
+      "purpose": "Builds credibility by showcasing technical reliability/scale at a glance.",
+      "props": []
+    },
+    {
+      "name": "PricingCtaSection",
+      "path": "src/components/PricingCtaSection.jsx",
+      "purpose": "Drives conversions, makes pricing/entry action direct and obvious for new users.",
+      "props": [
+        "onGetStarted",
+        "onContactSales"
+      ]
+    },
+    {
+      "name": "Footer",
+      "path": "src/components/Footer.jsx",
+      "purpose": "Defines legal and navigational site end, maintains brand's code-aesthetic to the last element.",
+      "props": []
+    }
+  ],
+  "pages": [
+    {
+      "name": "Home",
+      "route": "/",
+      "file": "src/pages/Home.jsx",
+      "uses": [
+        "Header",
+        "HeroTerminal",
+        "FeaturesGrid",
+        "SDKSupportTabs",
+        "StatsStrip",
+        "PricingCtaSection",
+        "Footer"
+      ]
+    }
+  ],
+  "notes": "Design DNA: Warp terminal-inspired, deep navy backgrounds, hyper-clean Roobert UI \u0026 JetBrains Mono duotone typography, surface layering, radial ambient glows and strong shadow elevation for terminal/code/feature sections. High-contrast CTA, animated section transitions. No light mode. Spacing grid: 8px base, 24px/40px anchors.. Animation: framer-motion slide/fade/flip with shimmer for CTA. Interaction: glowing focus, animated hovers, CTA shimmer, section mount transitions. Color scheme: dark-only: deep navy (#0b0d14) bg, #ffffff text, teal (#16d5e6) primary, coral (#ff7a59) accent."
+}
